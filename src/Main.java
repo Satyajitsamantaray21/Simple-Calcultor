@@ -30,7 +30,7 @@ public class Main {
                      }else {
                          System.out.println("Division of " + i + " and " + j + " is " + res);
                      }
-                 }else if(n==5){
+                 }else {
                      System.out.println("Modulus of "+i+" and "+j+" is "+(i%j));
                  }
              }else{
@@ -38,7 +38,7 @@ public class Main {
              }
              System.out.println("You want to do more Operation:(yes/no)?");
 
-              String s;
+
               boolean b=false;
               do {
                   str=sc.next();
